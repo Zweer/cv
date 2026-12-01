@@ -75,6 +75,21 @@ persons:
         use_for: Italian CV (the default for every posting)
       - file: ro-eng
         use_for: only when the posting explicitly requires an English CV (still subject to the language gate)
-    career_goals: []  # empty until first setup (00-flow.md step 0)
-    energizers: []    # empty until first setup (00-flow.md step 0)
-    drains: []        # empty until first setup (00-flow.md step 0)
+    career_goals:
+      - "Leave a toxic workplace as soon as possible, without worsening pay or the security of a permanent contract"
+      - "More money, growth opportunities and, above all, a better work-life balance"
+      - "Public or private sector does not matter; remote work is very welcome"
+      - "Not willing to move away from Genoa for now"
+    energizers:
+      - "Solving problems"
+      - "Bringing as much technology as possible into the way an organisation works"
+    drains:
+      - "Toxic environments: shouting, petty rivalries"
+      - "Being the only one able to do many things, and being expected to work very late because of it"
+    # Practical constraints (not goals, used for fit scoring and the offer bar):
+    #   - Lives in Campomorone (Genoa); not relocating for now
+    #   - Current: permanent contract in the public health service (ASL), about 24k gross a year,
+    #     around 1,550-1,600 net a month over 13 months, close to home (figures given by Nic, not checked on a payslip)
+    #   - Bar: at least about 1,700 net a month (13 months), without losing the permanent contract
+    #     unless there is a concrete offer; working hours are not a problem
+    #   - Public-sector mobility (another ASL, the Region, the municipality) keeps the permanent contract
