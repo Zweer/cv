@@ -11,21 +11,20 @@ location: Campomorone (GE), Italy
 citizenship: italiana
 links:
   linkedin: https://www.linkedin.com/in/rossellaromeo84
-abstract: Assistente amministrativa di Direzione Medica Ospedaliera, proattiva, appassionata di tecnologia, comunicazione digitale e di digital transformation
+abstract: "Assistente amministrativa con oltre cinque anni in una Direzione Medica Ospedaliera e laurea magistrale in Amministrazione e Politiche Pubbliche, con una tesi sull'intelligenza artificiale nella pubblica amministrazione. Mi piace portare strumenti digitali nei processi di lavoro."
 
 skills:
-  - atteggiamento empatico
-  # - propensione all'ascolto
-  - comportamento assertivo
-  # - folium, piattaforma areas
-  - time management
-  - digital awereness
-  - team leading
-  # - autonomia
-  - doti organizzative
-  - propensione alla crescita
+  - gestione documentale e protocollo
+  - posta elettronica certificata (PEC) e comunicazioni istituzionali
+  - Excel e gestione di database e archivi
+  - gestionale NSO (ordini d'acquisto)
+  - organizzazione di riunioni e verbalizzazione
+  - intelligenza artificiale nella pubblica amministrazione
   - problem solving
-  - lateral thinking
+  - gestione di documenti riservati
+  # - propensione all'ascolto
+  # - folium, piattaforma areas
+  # - autonomia
 
 certifications:
   - ECDL
@@ -59,17 +58,13 @@ works:
     title: Assistente Amministrativo
     resume: true
     tasks:
-      - Gestione delle comunicazioni interne ed esterne tramite posta elettronica e posta elettronica certificata (PEC).
-      - Interlocuzione con i servizi interni per lo scambio di informazioni e documenti.
-      - Interfaccia con interlocutori interni ed esterni.
-      - Redazione di bozze di note mediante strumenti di videoscrittura.
+      - Gestione delle comunicazioni interne ed esterne tramite posta elettronica e PEC, anche con documentazione riservata e sensibile.
+      - Redazione di bozze di note; organizzazione di call e riunioni, verbalizzazione e archiviazione della documentazione.
       - Monitoraggio delle scadenze e supporto nel follow-up delle attività in corso.
-      - Organizzazione di call e riunioni, verbalizzazione degli incontri e archiviazione della relativa documentazione.
-      - Aggiornamento di database e archivi documentali.
-      - Utilizzo di fogli di calcolo Excel.
-      - Invio di ordini di acquisto di servizi tramite sistema gestionale NSO.
-      - Gestione di documentazione riservata e sensibile con garanzia di riservatezza.
-      - Supporto operativo in situazioni di urgenza, con capacità di gestire le priorità.
+      - Aggiornamento di database e archivi documentali, anche con fogli di calcolo Excel.
+      - Invio di ordini di acquisto di servizi tramite il sistema gestionale NSO.
+      - Componente del gruppo di lavoro sull'introduzione dell'intelligenza artificiale in ASL; redatta una relazione su 5-6 casi d'uso.
+      - Supporto operativo nelle urgenze, gestendo le priorità.
     tasks-extended:
     skills:
 
@@ -80,13 +75,10 @@ works:
     title: Coadiutore Amministrativo
     resume: true
     tasks:
-      - Gestione delle comunicazioni interne ed esterne tramite posta elettronica e posta elettronica certificata (PEC).
-      - Ricerca e consultazione di documentazione e modulistica attraverso il sistema Intranet aziendale.
+      - Gestione delle comunicazioni interne ed esterne tramite posta elettronica e PEC.
+      - Ricezione, scarico e smistamento della corrispondenza in entrata tramite il sistema di protocollo aziendale.
+      - Ricerca e consultazione di documentazione e modulistica attraverso la Intranet aziendale.
       - Interlocuzione con i servizi interni per lo scambio di informazioni e documenti.
-      - Gestione di documentazione riservata e sensibile con piena garanzia di riservatezza e discrezione.
-      - Interfaccia con interlocutori interni ed esterni.
-      - Utilizzo di fogli di calcolo Excel.
-      - Ricezione, scarico e smistamento della corrispondenza in entrata tramite il sistema di protocollo aziendale
     tasks-extended:
     skills:
 
@@ -383,30 +375,12 @@ educations:
     from: 06/2021
     to: 06/2021
     title: Attestato di frequenza al Corso online di Addetto al Digital Marketing con Business English
-    tasks:
-      - Conoscenze di base di digital marketing
-      - Comunicazione online
-      - Social media marketing
-      - Sviluppo del Business English, con particolare riferimento alla redazione di e-mail e alla terminologia professionale
 
   - structure: Ente di formazione Manager S.r.l.
     location: Torino
     from: 05/2020
     to: 05/2020
     title: Attestato di partecipazione al Corso online di Addetto alla Gestione delle Risorse Umane (80 ore)
-    tasks:
-      - Cenni di amministrazione del personale
-      - La comunicazione interpersonale
-      - Analisi delle competenze trasversali
-      - Elaborazione e definizione del profilo professionale
-      - "Gli annunci di ricerca: annuncio efficace"
-      - "Lo screening dei curricula: criteri di scelta del profilo"
-      - "Test di selezione: tipologie"
-      - "Il colloquio di selezione: scelta dello stile e delle aree d'indagine"
-      - Individuazione delle domande in base agli obiettivi di ricerca
-      - Scelta della tipologia di colloquio da utilizzare
-      - "Assessment center: prove di gruppo e prove individuali"
-      - Stesura della scheda candidato
 
   # - structure: Ente di formazione Abea S.r.l.
   #   location: Milano
